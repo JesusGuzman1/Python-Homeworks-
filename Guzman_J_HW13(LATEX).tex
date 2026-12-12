@@ -1,0 +1,66 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath}
+\usepackage{enumerate}
+\usepackage{xcolor}
+\begin{document}
+\begin{center}
+    {\Large{\textbf{PHYS 20323/60323: Fall 2025 - LaTeX Example}}}
+\end{center}
+\vspace{0.3cm}
+1. At time t = 0 a particle is represented by the wave function\\
+
+\begin{equation}
+    \Psi(x)=
+    \begin{cases}
+        A\frac{x}{a}, & 0 \le x \le a\\
+        A\frac{(b-x)}{(b-a)}, & a \le x \le b \\
+        0, & \text{otherwise}
+    \end{cases}
+\end{equation}
+\vspace{0.5cm}
+where $A$, $a$ and $b$ are constants. \\
+\vspace{0.2cm}
+\indent{(a) (3.3 points) Normalize $\Psi$(i.e., find A terms of \textit{a} and \textit{b}).}\\ 
+\vspace{0.2cm} 
+\indent{(b) (3.3 points) Where os the particle likely to be found at \textit{t} = 0?.}\\
+\vspace{0.2cm}
+\indent{(c) (3.3 points) What is the expectation value of \textit{x}?.}\\
+
+\noindent2. {\textbf{The following questions refer to stars in the Table below.}}\\
+\indent\textit{Note: There may be multiple answers.}\\
+
+\begin{center}
+\begin{tabular}{|>{\centering\arraysbackslash}m{1.35cm}|>{\centering\arraysbackslash}m{1.65cm}|>{\centering\arraysbackslash}m{1.75cm}|>{\centering\arraysbackslash}m{2.4cm}|>{\centering\arraysbackslash}m{2cm}|>{\centering\arraysbackslash}m{1.55cm}|>{\centering\arraysbackslash}m{1.35cm}|}
+    \hline
+    \textbf{Name}& \textbf{Mass}& \textbf{luminosity} & \textbf{Lifetime} &\textbf{Temperature} & \textbf{Radius} &\textbf{Variable?}\\
+    \hline
+    $\delta$ Scu. & 2.0$M_{\odot}$ && $5.0\times10^{8}$ years && 2.0$R_{\odot}$ & Y\\
+    $\gamma$ Del. & 0.7$M_{\odot}$ && $4.5\times10^10$ years & 5000 K && N\\
+    $\beta$ Cyg. & 1.3$M_{\odot}$ & 3.5$L_{\odot}$ &&&& Y\\
+    $\eta$ Car. & 60.$M_{\odot}$ & $10^6$ & $8.0\times10^5$ years &&&Y\\
+    $\varepsilon$ Eri. & 6.0$M_{\odot}$ & $10^3$$L_{\odot}$ && 20,000 K && N\\
+    $\alpha$ Cen. & 1.0$M_{\odot}$&&&6000K&1.0$R_{\odot}$&N
+\end{tabular}
+\end{center}
+\vspace{0.2cm}
+
+\indent{ (a) (4 points) Which of these stars will produce a planetary nebula.}\\
+\vspace{0.2cm}
+\indent{(b) (4 points) Elements heavier than \texttt{Carbon} will be produced in which stars.}\\
+
+\noindent{3. An electron is found to be in the spin state (in the \textit{z}-basis): $\chi = A \begin{pmatrix} 3i\\ 4 \end{pmatrix}$\\
+\indent{(a) (5 points) Determine the possible values of A such that the state is normalized.}\\
+\indent{(b) (5 points) Find the expectation values of operators \color{red}$S_x$, \color{purple}$S_y$, \color{yellow}$S_z$, \color{black} and $S^2$}\\
+
+\indent{The matrix representations in the $z$-basis for the components of electron spin operations are given by:}\\
+
+\begin{left}
+\begin{equation}
+    \Large
+    \color{red}S_x=\frac{\hbar}{2} \begin{pmatrix}0&1\\1&0\end{pmatrix};\quad
+    \color{purple}S_y=\frac{\hbar}{2}\begin{pmatrix} 0&-i \\ i & 0 \end{pmatrix};\quad
+    \color{orange}S_z=\frac{\hbar}{2} \begin{pmatrix}1&0 \\ 0&-1 \end{pmatrix}
+\end{equation}
+\end{left}
+\end{document}
